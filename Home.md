@@ -6,6 +6,6 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 [Explicación del proyecto](./Proyecto)
 
-[Arquitectura](./Arquitectura primer proyecto)
+[Arquitectura primer proyecto](./Arquitectura primer proyecto)
 
-[Documentación](./Proyecto)
+[Proyecto](./Proyecto)
